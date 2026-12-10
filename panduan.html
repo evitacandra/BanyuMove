@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panduan - BanyuMove</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['"Poppins"', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-100 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
+
+    <!-- Navbar -->
+    <header class="fixed top-4 inset-x-0 z-50 px-4 sm:px-6">
+        <nav class="max-w-6xl mx-auto bg-white/95 backdrop-blur-md rounded-full px-4 sm:px-6 py-2.5 shadow-md border border-slate-200/80 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2.5">
+                <span class="w-9 h-9 rounded-full bg-blue-700 text-amber-300 font-bold flex items-center justify-center text-sm">BM</span>
+                <span class="text-lg font-bold text-blue-950">Banyu<span class="text-amber-500">Move</span></span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-2 text-sm font-medium text-slate-600">
+                <a href="index.html" class="px-3.5 py-1.5 rounded-full hover:bg-blue-50 hover:text-blue-700 transition">Beranda</a>
+                <a href="rute.html" class="px-3.5 py-1.5 rounded-full hover:bg-blue-50 hover:text-blue-700 transition">Cari Rute</a>
+                <a href="koridor.html" class="px-3.5 py-1.5 rounded-full hover:bg-blue-50 hover:text-blue-700 transition">Koridor</a>
+                <a href="pemesanan.html" class="px-3.5 py-1.5 rounded-full hover:bg-blue-50 hover:text-blue-700 transition">Pemesanan</a>
+                <a href="panduan.html" class="px-4 py-1.5 rounded-full bg-blue-700 text-white font-semibold">Panduan</a>
+            </div>
+
+            <a href="login.html" class="px-5 py-2 rounded-full bg-amber-400 hover:bg-amber-300 text-blue-950 text-sm font-semibold transition shadow-sm">Login</a>
+        </nav>
+    </header>
+
+    <main class="flex-grow">
+        <!-- Header -->
+        <div class="bg-blue-800 text-white pt-32 pb-16 rounded-b-[2.5rem] shadow-sm">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <span class="inline-block text-xs font-semibold uppercase tracking-wider text-amber-300 mb-2">Panduan Pengguna</span>
+                <h1 class="text-3xl sm:text-4xl font-bold text-white leading-tight">Cara Pakai BanyuMove</h1>
+                <p class="mt-2.5 text-sm sm:text-base text-blue-100 max-w-xl">Ikuti empat langkah singkat di bawah ini untuk cek rute sampai pemesanan tiket.</p>
+            </div>
+        </div>
+
+        <!-- Konten Utama -->
+        <section class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 pb-20 space-y-6">
+
+            <!-- Grid 4 Lngkah Panduan -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <!-- Langkah 1 -->
+                <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-sm border border-slate-200/80 hover:border-amber-400 transition-all duration-300 hover:-translate-y-1 hover:shadow-md flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="w-10 h-10 rounded-2xl bg-blue-700 text-amber-300 font-bold text-sm flex items-center justify-center shrink-0">01</span>
+                            <h2 class="text-lg font-bold text-blue-950">Cari rute perjalanan</h2>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed">Buka halaman <a href="rute.html" class="font-semibold text-blue-700 hover:underline">Cari Rute</a>, pilih halte asal dan tujuan, lalu klik tombol <b>Cari Rute</b> untuk melihat koridor yang lewat.</p>
+                    </div>
+
+                    <div class="mt-5 grid grid-cols-2 gap-3 pt-4 border-t border-slate-100">
+                        <div class="p-3 rounded-2xl bg-blue-50/70 border border-blue-100">
+                            <span class="block text-[10px] font-semibold uppercase tracking-wider text-blue-700">Halte Asal</span>
+                            <span class="text-xs font-medium text-slate-700">Pilih titik berangkat</span>
+                        </div>
+                        <div class="p-3 rounded-2xl bg-blue-50/70 border border-blue-100">
+                            <span class="block text-[10px] font-semibold uppercase tracking-wider text-blue-700">Halte Tujuan</span>
+                            <span class="text-xs font-medium text-slate-700">Pilih halte tujuan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Langkah 2 -->
+                <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-sm border border-slate-200/80 hover:border-amber-400 transition-all duration-300 hover:-translate-y-1 hover:shadow-md flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="w-10 h-10 rounded-2xl bg-amber-400 text-blue-950 font-bold text-sm flex items-center justify-center shrink-0">02</span>
+                            <h2 class="text-lg font-bold text-blue-950">Cek jalur dan koridor</h2>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed">Lihat titik awal, tujuan akhir, dan daftar halte di halaman <a href="koridor.html" class="font-semibold text-blue-700 hover:underline">Koridor</a> supaya tidak salah naik bus.</p>
+                    </div>
+
+                    <div class="mt-5 pt-4 border-t border-slate-100">
+                        <a href="koridor.html" class="inline-flex items-center gap-1 text-xs font-semibold text-blue-700 hover:text-amber-600 transition">Buka daftar koridor K1 – K4 &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Langkah 3 -->
+                <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-sm border border-slate-200/80 hover:border-amber-400 transition-all duration-300 hover:-translate-y-1 hover:shadow-md flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="w-10 h-10 rounded-2xl bg-blue-700 text-amber-300 font-bold text-sm flex items-center justify-center shrink-0">03</span>
+                            <h2 class="text-lg font-bold text-blue-950">Simpan rute favorit</h2>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed">Klik <b>Simpan Favorit</b> di hasil pencarian kalau rutenya sering kamu pakai, biar nanti tinggal klik tanpa cari ulang.</p>
+                    </div>
+
+                    <div class="mt-5 p-3.5 rounded-2xl bg-blue-50/80 border border-blue-100 text-xs text-blue-950 leading-relaxed">
+                        <b>Catatan:</b> Rute favorit dan riwayat pencarian disimpan langsung di browser perangkatmu.
+                    </div>
+                </div>
+
+                <!-- Langkah 4 -->
+                <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-sm border border-slate-200/80 hover:border-amber-400 transition-all duration-300 hover:-translate-y-1 hover:shadow-md flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="w-10 h-10 rounded-2xl bg-amber-400 text-blue-950 font-bold text-sm flex items-center justify-center shrink-0">04</span>
+                            <h2 class="text-lg font-bold text-blue-950">Isi form pemesanan</h2>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed">Masukkan nama, email, nomor HP, tanggal naik, jumlah penumpang, dan metode bayar. Pastikan datanya benar sebelum dikirim.</p>
+                    </div>
+
+                    <div class="mt-5 p-3.5 rounded-2xl bg-amber-100/80 border border-amber-300 text-xs text-blue-950 leading-relaxed">
+                        <b>Catatan:</b> Kursi tidak bisa dipilih. 
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Banner Ajakan atau CTA -->
+            <div class="bg-blue-900 text-white rounded-3xl p-6 sm:p-8 shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-bold text-white">Sudah siap mencoba?</h2>
+                    <p class="mt-1.5 text-sm text-blue-200">Langsung cek rute perjalananmu atau lihat daftar koridor yang tersedia.</p>
+                </div>
+
+                <div class="flex flex-wrap gap-3 shrink-0">
+                    <a href="rute.html" class="px-6 py-3 rounded-full bg-amber-400 hover:bg-amber-300 text-blue-950 font-semibold text-sm transition shadow-sm">Cari Rute</a>
+                    <a href="koridor.html" class="px-6 py-3 rounded-full bg-blue-700 hover:bg-blue-600 text-white border border-blue-500/50 font-semibold text-sm transition">Lihat Koridor</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+<!-- Footer -->
+    <footer class="bg-blue-950 text-slate-300 py-12 border-t border-blue-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between gap-8 pb-8 border-b border-blue-900">
+                
+                <!-- Kontak Email -->
+                <div>
+                    <div class="flex items-center gap-2.5">
+                        <span class="w-8 h-8 rounded-full bg-amber-400 text-blue-950 font-bold flex items-center justify-center text-xs">BM</span>
+                        <span class="text-lg font-bold text-white">Banyu<span class="text-amber-400">Move</span></span>
+                    </div>
+                    <p class="mt-3 text-sm text-blue-200/80 max-w-md leading-relaxed">Platform informasi rute, jadwal koridor, dan layanan E-Ticketing bus Trans Banyumas.</p>
+                    <div class="mt-4">
+                        <a href="mailto:evitacandra89@gmail.com" class="inline-flex items-center gap-2.5 text-sm text-blue-200 hover:text-amber-400 transition">
+                            <img src="email.png" alt="Logo Email" class="w-7 h-7 object-contain">
+                            <span>evitacandra89@gmail.com</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Navigation -->
+                <div>
+                    <h3 class="text-xs font-semibold text-white uppercase tracking-wider mb-3">Quick Navigation</h3>
+                    <ul class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-blue-200/80">
+                        <li><a href="index.html" class="hover:text-amber-400 transition">Beranda</a></li>
+                        <li><a href="rute.html" class="hover:text-amber-400 transition">Cari Rute</a></li>
+                        <li><a href="koridor.html" class="hover:text-amber-400 transition">Koridor</a></li>
+                        <li><a href="pemesanan.html" class="hover:text-amber-400 transition">Pemesanan</a></li>
+                        <li><a href="panduan.html" class="hover:text-amber-400 transition">Panduan</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-6 text-center md:text-left text-xs text-blue-300/60">
+                <p>&copy; 2026 BanyuMove. Evita Candra Prawita Sari</p>
+            </div>
+        </div>
+    </footer>

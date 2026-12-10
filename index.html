@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>BanyuMove - Panduan Perjalanan Trans Banyumas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['"Poppins"', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-sky-200 text-slate-800 font-sans antialiased">
+
+    <header class="fixed top-4 inset-x-0 z-50 px-4 sm:px-6">
+        <nav class="max-w-6xl mx-auto bg-white/95 backdrop-blur-md rounded-full px-4 sm:px-6 py-2.5 shadow-lg border border-slate-200/80 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2.5">
+                <span class="w-9 h-9 rounded-full bg-blue-700 text-amber-300 font-bold flex items-center justify-center text-sm">BM</span>
+                <span class="text-lg font-bold text-blue-950">Banyu<span class="text-amber-500">Move</span></span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-2 text-sm font-medium text-slate-600">
+                <a href="index.html" class="px-4 py-1.5 rounded-full bg-blue-700 text-white font-semibold">Beranda</a>
+                <a href="rute.html" class="px-3.5 py-1.5 rounded-full hover:bg-blue-50 hover:text-blue-700 transition">Cari Rute</a>
+                <a href="koridor.html" class="px-3.5 py-1.5 rounded-full hover:bg-blue-50 hover:text-blue-700 transition">Koridor</a>
+                <a href="pemesanan.html" class="px-3.5 py-1.5 rounded-full hover:bg-blue-50 hover:text-blue-700 transition">Pemesanan</a>
+                <a href="panduan.html" class="px-3.5 py-1.5 rounded-full hover:bg-blue-50 hover:text-blue-700 transition">Panduan</a>
+            </div>
+
+            <a href="login.html" class="px-5 py-2 rounded-full bg-amber-400 hover:bg-amber-300 text-blue-950 text-sm font-semibold transition shadow-sm">Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="relative min-h-screen flex items-center justify-center bg-slate-900 bg-cover bg-center" style="background-image: url('banyumas-bus-hero.png');">
+            <div class="absolute inset-0 bg-gradient-to-b from-slate-950/75 via-blue-950/65 to-slate-950/80"></div>
+
+            <div class="relative max-w-3xl mx-auto px-4 sm:px-6 pt-20 text-center">
+                <span class="inline-block px-4 py-1.5 mb-4 text-xs font-medium tracking-wider uppercase rounded-full bg-amber-400/20 text-amber-300 border border-amber-300/40">Panduan Trans Banyumas</span>
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-snug">Naik Trans Banyumas <span class="text-amber-400">Tanpa Bingung</span></h1>
+                <p class="mt-4 text-sm sm:text-base text-slate-200 max-w-xl mx-auto leading-relaxed">Cek jalur koridor, daftar halte, dan rencanakan perjalananmu di Banyumas.</p>
+                <div class="mt-8 flex flex-col sm:flex-row gap-3.5 justify-center">
+                    <a href="rute.html" class="px-7 py-3 rounded-full bg-amber-400 hover:bg-amber-300 text-blue-950 font-semibold text-sm transition-all duration-300 hover:-translate-y-1 shadow-lg">Cari Rute</a>
+                    <a href="koridor.html" class="px-7 py-3 rounded-full bg-blue-700/85 hover:bg-blue-600 text-white border border-blue-400/30 font-medium text-sm transition-all duration-300 hover:-translate-y-1">Lihat Koridor</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Layanan Utama -->
+        <section class="min-h-screen flex items-center py-20 bg-sky-200 border-b border-sky-300/60">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+                <div class="max-w-2xl">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-blue-950 bg-amber-300 px-3 py-1 rounded-full">Layanan Utama</span>
+                    <h2 class="mt-3 text-2xl sm:text-3xl font-bold text-blue-950 leading-snug">Informasi Perjalanan Trans Banyumas dalam Satu Tempat</h2>
+                    <p class="mt-2.5 text-slate-700 text-sm sm:text-base">Pilih menu di bawah ini untuk cari rute, cek daftar koridor, atau melakukan pemesanan tiket.</p>
+                </div>
+
+                <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Card 1 -->
+                    <div class="p-7 rounded-2xl bg-white border border-sky-300/70 shadow-md hover:border-amber-400 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl flex flex-col justify-between">
+                        <div>
+                            <span class="w-10 h-10 rounded-xl bg-amber-400 text-blue-950 font-bold text-sm flex items-center justify-center mb-4">1</span>
+                            <h3 class="text-lg font-semibold text-blue-950">Cari Rute</h3>
+                            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Pilih halte asal dan tujuan atau lihat koridor mana yang harus dinaiki.</p>
+                        </div>
+                        <a href="rute.html" class="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-blue-700 hover:text-amber-600 transition">Cek rute &rarr;</a>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="p-7 rounded-2xl bg-white border border-sky-300/70 shadow-md hover:border-amber-400 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl flex flex-col justify-between">
+                        <div>
+                            <span class="w-10 h-10 rounded-xl bg-blue-700 text-amber-300 font-bold text-sm flex items-center justify-center mb-4">2</span>
+                            <h3 class="text-lg font-semibold text-blue-950">Daftar Koridor</h3>
+                            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Lihat jalur K1, K2, K3A, K3B, dan K4 lengkap dengan titik awal dan akhirnya.</p>
+                        </div>
+                        <a href="koridor.html" class="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-blue-700 hover:text-amber-600 transition">Lihat koridor &rarr;</a>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="p-7 rounded-2xl bg-white border border-sky-300/70 shadow-md hover:border-amber-400 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl flex flex-col justify-between">
+                        <div>
+                            <span class="w-10 h-10 rounded-xl bg-amber-400 text-blue-950 font-bold text-sm flex items-center justify-center mb-4">3</span>
+                            <h3 class="text-lg font-semibold text-blue-950">Pemesanan Tiket</h3>
+                            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Pengisian data penumpang dan pemesanan tiket di BanyuMove.</p>
+                        </div>
+                        <a href="pemesanan.html" class="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-blue-700 hover:text-amber-600 transition">Coba pemesanan &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Daftar Fasilitas -->
+        <section class="min-h-screen flex items-center py-20 bg-blue-200 border-b border-blue-300/60">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+                <div class="max-w-2xl">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-white bg-blue-700 px-3 py-1 rounded-full">Kenyamanan Armada</span>
+                    <h2 class="mt-3 text-2xl sm:text-3xl font-bold text-blue-950 leading-snug">Fasilitas di Dalam Bus dan Halte</h2>
+                    <p class="mt-2 text-sm sm:text-base text-slate-700">Fasilitas yang tersedia untuk penumpang selama perjalanan</p>
+                </div>
+
+                <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-white rounded-2xl overflow-hidden border border-blue-300/70 shadow-md hover:border-amber-400 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                        <div class="h-48 bg-slate-200 overflow-hidden">
+                            <img src="KursiPenumpang.png" alt="Kursi penumpang" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-base font-semibold text-blue-950">Kursi penumpang</h3>
+                            <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">Tempat duduk penumpang umum di dalam bus ber-AC.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl overflow-hidden border border-blue-300/70 shadow-md hover:border-amber-400 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                        <div class="h-48 bg-slate-200 overflow-hidden">
+                            <img src="TampakDepan.jpeg" alt="Bus tampak depan" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-base font-semibold text-blue-950">Bus tampak depan</h3>
+                            <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">Tampilan bagian depan armada bus Trans Banyumas.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl overflow-hidden border border-blue-300/70 shadow-md hover:border-amber-400 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                        <div class="h-48 bg-slate-200 overflow-hidden">
+                            <img src="Halte.png" alt="Halte BanyuMove" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-base font-semibold text-blue-950">Halte</h3>
+                            <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">Titik tunggu penumpang untuk naik dan turun dari bus.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl overflow-hidden border border-blue-300/70 shadow-md hover:border-amber-400 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                        <div class="h-48 bg-slate-200 overflow-hidden">
+                            <img src="TempatBerdiri.jpeg" alt="Area berdiri" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-base font-semibold text-blue-950">Area berdiri</h3>
+                            <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">Ruang untuk penumpang berdiri lengkap dengan pegangan tangan.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <section class="min-h-screen flex items-center py-20">
+        <!-- Langkah Penggunaan -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                    <div class="max-w-2xl">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-amber-300 bg-blue-900 px-3 py-1 rounded-full">Cara Penggunaan</span>
+                        <h2 class="mt-3 text-2xl sm:text-3xl font-bold text-blue-950 leading-snug">Langkah Mudah Menggunakan BanyuMove</h2>
+                        <p class="mt-2 text-sm sm:text-base text-slate-700">Ikuti urutan singkat ini sebelum kamu mulai naik bus.</p>
+                    </div>
+                    <a href="panduan.html" class="inline-flex items-center gap-1 text-sm font-semibold text-blue-900 hover:text-blue-700 underline decoration-blue-700 decoration-2 underline-offset-4 transition shrink-0">Baca panduan lengkap &rarr;</a>
+                </div>
+
+                <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="p-6 rounded-2xl bg-white border border-amber-300/80 shadow-md hover:border-blue-600 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                        <span class="w-9 h-9 rounded-full bg-blue-700 text-amber-300 font-bold text-sm flex items-center justify-center mb-4">1</span>
+                        <h3 class="text-base font-semibold text-blue-950">Cari rute</h3>
+                        <p class="mt-2 text-sm text-slate-600 leading-relaxed">Pilih halte asal dan tujuan perjalananmu.</p>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-white border border-amber-300/80 shadow-md hover:border-blue-600 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                        <span class="w-9 h-9 rounded-full bg-amber-400 text-blue-950 font-bold text-sm flex items-center justify-center mb-4">2</span>
+                        <h3 class="text-base font-semibold text-blue-950">Cek koridor</h3>
+                        <p class="mt-2 text-sm text-slate-600 leading-relaxed">Lihat nomor koridor dan daftar halte yang dilewati.</p>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-white border border-amber-300/80 shadow-md hover:border-blue-600 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                        <span class="w-9 h-9 rounded-full bg-blue-700 text-amber-300 font-bold text-sm flex items-center justify-center mb-4">3</span>
+                        <h3 class="text-base font-semibold text-blue-950">Simpan rute</h3>
+                        <p class="mt-2 text-sm text-slate-600 leading-relaxed">Tandai rute yang sering dipakai agar mudah dibuka lagi.</p>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-white border border-amber-300/80 shadow-md hover:border-blue-600 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                        <span class="w-9 h-9 rounded-full bg-amber-400 text-blue-950 font-bold text-sm flex items-center justify-center mb-4">4</span>
+                        <h3 class="text-base font-semibold text-blue-950">Pesan tiket</h3>
+                        <p class="mt-2 text-sm text-slate-600 leading-relaxed">Isi data penumpang dan halaman simulasi pemesanan.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+<!-- Footer -->
+    <footer class="bg-blue-950 text-slate-300 py-12 border-t border-blue-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between gap-8 pb-8 border-b border-blue-900">
+                <!-- Kontak Email -->
+                <div>
+                    <div class="flex items-center gap-2.5">
+                        <span class="w-8 h-8 rounded-full bg-amber-400 text-blue-950 font-bold flex items-center justify-center text-xs">BM</span>
+                        <span class="text-lg font-bold text-white">Banyu<span class="text-amber-400">Move</span></span>
+                    </div>
+                    <p class="mt-3 text-sm text-blue-200/80 max-w-md leading-relaxed">Platform informasi rute, jadwal koridor, dan layanan E-Ticketing bus Trans Banyumas.</p>
+                    <div class="mt-4">
+                        <a href="mailto:evitacandra89@gmail.com" class="inline-flex items-center gap-2.5 text-sm text-blue-200 hover:text-amber-400 transition">
+                            <img src="email.png" alt="Logo Email" class="w-7 h-7 object-contain">
+                            <span>evitacandra89@gmail.com</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Navigation -->
+                <div>
+                    <h3 class="text-xs font-semibold text-white uppercase tracking-wider mb-3">Quick Navigation</h3>
+                    <ul class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-blue-200/80">
+                        <li><a href="index.html" class="hover:text-amber-400 transition">Beranda</a></li>
+                        <li><a href="rute.html" class="hover:text-amber-400 transition">Cari Rute</a></li>
+                        <li><a href="koridor.html" class="hover:text-amber-400 transition">Koridor</a></li>
+                        <li><a href="pemesanan.html" class="hover:text-amber-400 transition">Pemesanan</a></li>
+                        <li><a href="panduan.html" class="hover:text-amber-400 transition">Panduan</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="mt-6 text-center md:text-left text-xs text-blue-300/60">
+                <p>&copy; 2026 BanyuMove. Evita Candra Prawita Sari</p>
+            </div>
+        </div>
+    </footer>
